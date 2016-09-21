@@ -1,9 +1,9 @@
 # Clonar e Importar
-**Método uno:**
+**Método uno:**  
 En este vídeo se muestra cómo se clona el repositorio de GitHub y se importa el proyecto a la vez.
 http://up.joseserodio.es/#l_lWYnDp51Ox1w3JWU0p4A
 
-**Método dos:**
+**Método dos:**  
 En este caso se muestra cómo clonar primero el repositorio de GitHub y después, se importar el proyecto desde el repositorio local previamente clonado.  
 http://up.joseserodio.es/#g3wUnoBSx77bUZe9Bz6oHA
 
