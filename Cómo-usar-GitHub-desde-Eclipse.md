@@ -1,1 +1,0 @@
-https://jserodio.gitbooks.io/como-usar-github-desde-eclipse/content/
